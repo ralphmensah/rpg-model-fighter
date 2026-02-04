@@ -9,7 +9,7 @@ public class Rogue extends GameCharacter{
         if(Math.random() < 0.5){
             damage =damage * 3;
             target.takeDamage(damage);
-            System.out.printf("STAB!! %s  hits %s 's vital point! 3x", this.getName(), target.getName());
+            System.out.printf("STAB!! %s  hits %s 's vital point! 3x%n", this.getName(), target.getName());
             return;
         }
         target.takeDamage(damage);

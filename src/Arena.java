@@ -19,6 +19,11 @@ public class Arena {
         for (int i = 1; i <= 5; i++) {
             System.out.println("\n[Turn " + i + "]");
 
+//            Health
+            System.out.printf("Bilbo health -> %s%n", bilbo.getHealth());
+            System.out.printf("Conan health -> %s%n", conan.getHealth());
+            System.out.printf("Loki health -> %s%n", loki.getHealth());
+
             // Should take 10 recoil damage (Curse)
             // Should deal EITHER ~55 damage (Normal) OR ~165 damage (Crit)
             bilbo.attack(conan);

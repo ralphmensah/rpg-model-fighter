@@ -37,7 +37,6 @@ public abstract class GameCharacter {
 
     public void takeDamage(int amount) {
         this.health -= amount;
-        System.out.println(this.getName() + " hit with " + amount + " damage");
         if (this.getHealth() <= 0) {
             health = 0;
             System.out.println(this.name + " has been defeated");
@@ -61,7 +60,9 @@ public abstract class GameCharacter {
              System.out.println("Fully Healed");
              return ;
          }
-        setHealth(health+potion.healAmount);
+        var healAmt = health+potion.healAmount;
+        setHealth(healAmt);
+        System.out.printf("Healed + %s%n",healAmt);
     }
 
 
